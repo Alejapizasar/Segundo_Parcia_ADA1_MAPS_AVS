@@ -293,7 +293,7 @@ archivo (clase `Node`, `huffman_hidden`, `dfs_hidden` y el bloque principal) es
 el código que HackerRank ya trae bloqueado; aquí se incluye para poder probarlo
 en el computador.
 
-## Complejidad
+## Complejidad (Revisar Informe_SegundoParcialPractico_ADA_MAPS_AVS.pdf)
 
 - `decodeHuff`: Θ(m) en tiempo, con m la longitud de la cadena de ceros y
   unos. Cada bit hace un solo paso por el árbol. Espacio O(n) para el texto
@@ -301,7 +301,7 @@ en el computador.
 - Construcción del árbol: O(k log k), con k letras distintas, porque se hacen
   k − 1 uniones y cada una usa la cola de prioridad.
 
-## Limitación
+## Limitación (Revisar Informe_SegundoParcialPractico_ADA_MAPS_AVS.pdf)
 
 Con un texto de una sola letra repetida (por ejemplo `AAAA`) el programa da
 error, porque la raíz es una hoja y `decodeHuff` intenta bajar a un hijo que no
@@ -321,9 +321,11 @@ Huffman:
 
 ![Evidencia huffman](evidencia_huffman.png)
 
-# Video
+# Videos
 
-(enlace del video)
+[(enlace del video)](https://youtu.be/-4cbonrVO-0)
+[(enlace del video)](https://youtu.be/pifJcxdSKs4)
+
 
 # Problemas comunes
 
