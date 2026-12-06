@@ -18,7 +18,7 @@ cálculo de complejidad.
 | # | Ejercicio | Carpeta | Técnica |
 |---|-----------|---------|---------|
 | 1 | [Tree: Postorder Traversal](https://www.hackerrank.com/challenges/tree-postorder-traversal/problem) | `postorder/` | Recursión |
-| 2 | Tree: Huffman Decoding (https://www.hackerrank.com/challenges/tree-huffman-decoding/problem?isFullScreen=true) | `huffman/` | Recorrido del árbol de Huffman |
+| 2 | [Tree: Huffman Decoding](https://www.hackerrank.com/challenges/tree-huffman-decoding/problem?isFullScreen=true) | `huffman/` | Recorrido del árbol de Huffman |
 
 ## Requisitos
 
